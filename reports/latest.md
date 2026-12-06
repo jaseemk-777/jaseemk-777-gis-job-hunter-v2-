@@ -1,6 +1,6 @@
 # GIS Job Hunter V2 — latest cloud scan
 
-Scan: 06 Dec 2026, 17:24 UTC
+Scan: 06 Dec 2026, 23:35 UTC
 
 - Matches now visible in supported sources: **3**
 - New to YOUR tracker: **0** (not the same as newly posted)
