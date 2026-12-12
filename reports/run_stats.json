@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-11T01:53:31.142660+00:00",
-  "raw_fetched": 909,
-  "matched": 4,
-  "new_leads": 2,
-  "new_with_verified_recent_post_dates": 2,
+  "run_utc": "2026-12-12T01:49:45.491860+00:00",
+  "raw_fetched": 916,
+  "matched": 2,
+  "new_leads": 0,
+  "new_with_verified_recent_post_dates": 0,
   "source_notes": [
-    "ATS: AiDASH: fetched 19 raw listings",
-    "ATS: Planet: fetched 119 raw listings",
-    "ATS: Tomorrow.io: fetched 16 raw listings",
-    "Remotive: fetched 14 raw listings",
-    "Himalayas: fetched 141 raw listings",
+    "ATS: AiDASH: fetched 21 raw listings",
+    "ATS: Planet: fetched 121 raw listings",
+    "ATS: Tomorrow.io: fetched 17 raw listings",
+    "Remotive: fetched 13 raw listings",
+    "Himalayas: fetched 144 raw listings",
     "Arbeitnow: fetched 600 raw listings"
   ]
 }
