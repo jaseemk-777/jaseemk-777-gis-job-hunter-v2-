@@ -1,6 +1,6 @@
 # GIS Job Hunter V2 — latest cloud scan
 
-Scan: 26 Dec 2026, 15:10 UTC
+Scan: 26 Dec 2026, 21:02 UTC
 
 - Matches now visible in supported sources: **2**
 - New to YOUR tracker: **0** (not the same as newly posted)
@@ -14,7 +14,7 @@ Scan: 26 Dec 2026, 15:10 UTC
 - ATS: Planet: fetched 122 raw listings
 - ATS: Tomorrow.io: fetched 18 raw listings
 - Remotive: fetched 11 raw listings
-- Himalayas: fetched 141 raw listings
+- Himalayas: fetched 142 raw listings
 - Arbeitnow: fetched 600 raw listings
 
 ## India: 0 newly discovered matches
