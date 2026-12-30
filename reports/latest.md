@@ -1,10 +1,10 @@
 # GIS Job Hunter V2 — latest cloud scan
 
-Scan: 30 Dec 2026, 16:26 UTC
+Scan: 30 Dec 2026, 22:53 UTC
 
-- Matches now visible in supported sources: **3**
-- New to YOUR tracker: **1** (not the same as newly posted)
-- New to tracker with published dates in past 7 days: **1**
+- Matches now visible in supported sources: **2**
+- New to YOUR tracker: **0** (not the same as newly posted)
+- New to tracker with published dates in past 7 days: **0**
 - Original 95 lead audit: **0** exact employer+title matches; other leads require checking
 - No application forms or recruiter emails submitted.
 
@@ -12,7 +12,7 @@ Scan: 30 Dec 2026, 16:26 UTC
 
 - ATS: AiDASH: fetched 18 raw listings
 - ATS: Planet: fetched 115 raw listings
-- ATS: Tomorrow.io: fetched 21 raw listings
+- ATS: Tomorrow.io: fetched 20 raw listings
 - Remotive: fetched 10 raw listings
 - Himalayas: fetched 144 raw listings
 - Arbeitnow: fetched 600 raw listings
@@ -20,12 +20,8 @@ Scan: 30 Dec 2026, 16:26 UTC
 ## India: 0 newly discovered matches
 
 
-## Worldwide remote: 1 newly discovered matches
+## Worldwide remote: 0 newly discovered matches
 
-- **G2i Inc. — Weather & Climate Modeling Expert - AI Research Project** · Worldwide (per platform) · score 21
-  - https://himalayas.app/companies/g2i-inc/jobs/weather-climate-modeling-expert-ai-research-project
-  - Posted: 2026-12-30 | Posted in last 7 days | Remote | Potentially India-eligible; check timezone
-  - Source: Himalayas (remote) | Experience: Check requirements
 
 ## Middle East: 0 newly discovered matches
 
