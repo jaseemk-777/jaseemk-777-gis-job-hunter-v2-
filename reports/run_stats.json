@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-31T16:40:26.086014+00:00",
-  "raw_fetched": 903,
+  "run_utc": "2026-12-31T22:47:37.425715+00:00",
+  "raw_fetched": 904,
   "matched": 2,
   "new_leads": 0,
   "new_with_verified_recent_post_dates": 0,
   "source_notes": [
     "ATS: AiDASH: fetched 18 raw listings",
-    "ATS: Planet: fetched 114 raw listings",
+    "ATS: Planet: fetched 113 raw listings",
     "ATS: Tomorrow.io: fetched 20 raw listings",
     "Remotive: fetched 9 raw listings",
-    "Himalayas: fetched 142 raw listings",
+    "Himalayas: fetched 144 raw listings",
     "Arbeitnow: fetched 600 raw listings"
   ]
 }
